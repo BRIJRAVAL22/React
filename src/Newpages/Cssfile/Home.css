@@ -1,0 +1,55 @@
+.Main {
+  display: flex;
+  flex-direction: column;
+  gap: 6vh;
+  color: white;
+  padding: 10vh 5vh 20vh 5vh ;
+  background-color: #090d14;
+  box-sizing: border-box;
+  letter-spacing: .3px;
+  /* text-align: center; */
+  text-align: left;
+}
+ div button{
+width: 20vw;
+height: 5vh;
+border: 2px solid  darkgreen;
+border-radius: 20px;
+background-color: #24af96;
+color: white;
+&:hover{
+    background-color:#090d14;
+}
+}
+.para{
+  font-size: 1.2em;
+}
+.maincon{
+  padding: 10vh 0px;
+  gap: 6vh;
+}
+.icons{
+ height: 10vh;
+ width: 100%;
+ padding: 10vh 0vh;
+ display: flex;
+  
+}
+.paragr{
+  padding: 4vh 0vh;
+}
+.secoanc{
+  display: flex;
+  padding: 10vh 0vh;
+
+}
+.secnav{
+  display: flex;
+  flex-direction: column;
+
+}
+.navsecond{
+  text-decoration: none;
+  color: white;
+  
+}
